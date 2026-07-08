@@ -8,6 +8,7 @@ const sql = postgres(connectionString || 'postgres://placeholder', {
   max: 10,             // Max number of connections
   idle_timeout: 20,    // Max idle time in seconds
   connect_timeout: 10, // Connection timeout in seconds
+  ssl: 'require',      // Wajib untuk koneksi eksternal seperti Vercel ke Supabase
 });
 
 export default sql;
